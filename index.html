@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- ======================================================================
+       CONCEPT HEALTH CLINIC HOME
+       Internal Medicine & Geriatric Medicine · Denison, Texas
+       ----------------------------------------------------------------------
+       DEVELOPER NOTES
+       • Colour tokens, glass material and motion live in css/style.css
+       • Business data + chatbot graph live in js/config.js
+       • Portrait crops are generated from the client-supplied studio photograph.
+         Environmental imagery from Specialties/About is licensed stock and
+         should be swapped for approved clinic photography.
+       • Set window.CHC.forms.endpoint in js/config.js once the secure form
+         handler exists. Until then the form openly redirects to phone/email.
+       • Clinical copy, credentials, hours and suite number are pending final
+         clinic sign-off per the content master document.
+       ====================================================================== -->
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#103B5C" name="theme-color"/>
+<meta content="light" name="color-scheme"/>
+<!-- ============================ PRIMARY SEO ============================ -->
+<title>Internal &amp; Geriatric Medicine Denison TX | Concept Health</title>
+<meta content="Adult Internal Medicine and specialized Geriatric Medicine at Concept Health Clinic in Denison, TX. Rafay Latif, MD, MHA. Call (903) 600-2100." name="description"/>
+<meta content="Internal Medicine Denison TX, Geriatric Medicine Denison TX, Internal Medicine Doctor Denison TX, Geriatric Doctor Denison TX, Rafay Latif Denison, Concept Health Clinic Denison, adult medical care Denison TX, senior medical care Denison TX, geriatrician Sherman TX, primary care physician Denison Texas, frailty prevention, falls risk evaluation, polypharmacy medication review, transitions of care" name="keywords"/>
+<meta content="Concept Health Clinic" name="author"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+<meta content="index, follow" name="googlebot"/>
+<link href="https://www.concepthealthclinic.com/" rel="canonical"/>
+<!-- Geo / local signals -->
+<meta content="US-TX" name="geo.region"/>
+<meta content="Denison, Texas" name="geo.placename"/>
+<meta content="33.7557;-96.5367" name="geo.position"/>
+<meta content="33.7557, -96.5367" name="ICBM"/>
+<!-- ============================ SOCIAL CARDS ========================== -->
+<meta content="website" property="og:type"/>
+<meta content="Concept Health Clinic" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Internal &amp; Geriatric Medicine in Denison, TX | Concept Health Clinic" property="og:title"/>
+<meta content="Comprehensive adult care. Specialized geriatric expertise. Board-certified Internal Medicine and Geriatric Medicine with Rafay Latif, MD, MHA. Call (903) 600-2100." property="og:description"/>
+<meta content="https://www.concepthealthclinic.com/" property="og:url"/>
+<meta content="https://www.concepthealthclinic.com/assets/og-image.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="A physician reviewing care notes with a patient at Concept Health Clinic in Denison, Texas" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Internal &amp; Geriatric Medicine in Denison, TX | Concept Health Clinic" name="twitter:title"/>
+<meta content="Comprehensive adult care with specialized geriatric expertise. Call (903) 600-2100 to schedule with Rafay Latif, MD, MHA." name="twitter:description"/>
+<meta content="https://www.concepthealthclinic.com/assets/og-image.jpg" name="twitter:image"/>
+<!-- ============================ ICONS / FONTS ========================= -->
+<link href="assets/favicon-64.png" rel="icon" sizes="64x64" type="image/png"/>
+<link href="assets/logo-mark.png" rel="apple-touch-icon" sizes="256x256"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- ============================ STYLESHEETS =========================== -->
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" referrerpolicy="no-referrer" rel="stylesheet"/>
+<link href="css/style.min.css?v=58d190ff93" rel="stylesheet"/>
+<!-- ============================ SCHEMA.ORG ============================ -->
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "MedicalClinic",
+        "MedicalBusiness",
+        "LocalBusiness"
+      ],
+      "@id": "https://www.concepthealthclinic.com/#clinic",
+      "name": "Concept Health Clinic",
+      "alternateName": "Concept Health Clinic Denison",
+      "url": "https://www.concepthealthclinic.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.concepthealthclinic.com/#logo",
+        "url": "https://www.concepthealthclinic.com/assets/logo.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Concept Health Clinic"
+      },
+      "image": "https://www.concepthealthclinic.com/assets/og-image.jpg",
+      "telephone": "+1-903-600-2100",
+      "email": "info@concepthealthclinic.com",
+      "slogan": "Comprehensive Adult Care. Specialized Geriatric Expertise.",
+      "description": "Concept Health Clinic provides compassionate, evidence-based Internal Medicine and Geriatric Care supporting health, independence and quality of life through every stage of adult life in Denison, Texas.",
+      "priceRange": "$$",
+      "currenciesAccepted": "USD",
+      "paymentAccepted": "Cash, Check, Credit Card, Insurance",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "4616 US Highway 75, Suite 203 'A'",
+        "addressLocality": "Denison",
+        "addressRegion": "TX",
+        "postalCode": "75020",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 33.7557,
+        "longitude": -96.5367
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=4616+US+Highway+75+Suite+203+Denison+TX+75020",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Denison"
+        },
+        {
+          "@type": "City",
+          "name": "Sherman"
+        },
+        {
+          "@type": "City",
+          "name": "Pottsboro"
+        },
+        {
+          "@type": "City",
+          "name": "Howe"
+        },
+        {
+          "@type": "City",
+          "name": "Bells"
+        },
+        {
+          "@type": "City",
+          "name": "Van Alstyne"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Grayson County, Texas"
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "13:00"
+        }
+      ],
+      "medicalSpecialty": [
+        "InternalMedicine",
+        "Geriatric"
+      ],
+      "availableService": [
+        {
+          "@type": "MedicalTherapy",
+          "name": "General Adult Internal Medicine",
+          "description": "Preventive healthcare, chronic disease management, comprehensive medical evaluation, medication review and ongoing adult healthcare."
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Specialized Geriatric Medicine",
+          "description": "Comprehensive geriatric assessment, frailty prevention, falls risk evaluation, complex chronic condition management, polypharmacy review, transitions of care and goals of care planning."
+        }
+      ],
+      "employee": {
+        "@id": "https://www.concepthealthclinic.com/#physician"
+      },
+      "founder": {
+        "@id": "https://www.concepthealthclinic.com/#physician"
+      },
+      "faxNumber": "+1-903-205-8034"
+    },
+    {
+      "@type": "Physician",
+      "@id": "https://www.concepthealthclinic.com/#physician",
+      "name": "Rafay Latif, MD, MHA",
+      "givenName": "Rafay",
+      "familyName": "Latif",
+      "honorificSuffix": "MD, MHA",
+      "jobTitle": "Board-Certified Internal Medicine & Geriatric Medicine Physician",
+      "description": "Board-certified in Internal Medicine and Geriatric Medicine with 25+ years of hospital-based clinical experience. Former Chief Hospitalist at Harlem Hospital Center; Master of Health Administration from Columbia University.",
+      "telephone": "+1-903-600-2100",
+      "image": "https://www.concepthealthclinic.com/assets/dr-rafay-latif.jpg",
+      "url": "https://www.concepthealthclinic.com/dr-rafay-latif",
+      "worksFor": {
+        "@id": "https://www.concepthealthclinic.com/#clinic"
+      },
+      "medicalSpecialty": [
+        "InternalMedicine",
+        "Geriatric"
+      ],
+      "knowsAbout": [
+        "Healthy aging",
+        "Frailty prevention",
+        "Falls risk reduction",
+        "Transitions of care",
+        "Polypharmacy",
+        "Advance care planning",
+        "Healthcare quality improvement",
+        "Medical education"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Columbia University",
+          "department": "Mailman School of Public Health Master of Health Administration"
+        },
+        {
+          "@type": "MedicalOrganization",
+          "name": "Columbia University Harlem Hospital Center",
+          "description": "Internal Medicine Residency"
+        },
+        {
+          "@type": "MedicalOrganization",
+          "name": "Northwell Health / Zucker School of Medicine at Hofstra University",
+          "description": "Geriatric Medicine Fellowship"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "4616 US Highway 75, Suite 203 'A'",
+        "addressLocality": "Denison",
+        "addressRegion": "TX",
+        "postalCode": "75020",
+        "addressCountry": "US"
+      },
+      "faxNumber": "+1-903-205-8034"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.concepthealthclinic.com/#website",
+      "url": "https://www.concepthealthclinic.com/",
+      "name": "Concept Health Clinic",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://www.concepthealthclinic.com/#clinic"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.concepthealthclinic.com/#webpage",
+      "url": "https://www.concepthealthclinic.com/",
+      "name": "Internal & Geriatric Medicine Denison TX | Concept Health Clinic",
+      "isPartOf": {
+        "@id": "https://www.concepthealthclinic.com/#website"
+      },
+      "about": {
+        "@id": "https://www.concepthealthclinic.com/#clinic"
+      },
+      "primaryImageOfPage": "https://www.concepthealthclinic.com/assets/og-image.jpg",
+      "datePublished": "2026-11-01",
+      "dateModified": "2026-11-02",
+      "breadcrumb": {
+        "@id": "https://www.concepthealthclinic.com/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.concepthealthclinic.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.concepthealthclinic.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Internal Medicine in Denison, TX",
+          "item": "https://www.concepthealthclinic.com/internal-medicine-denison-tx"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Geriatric Medicine in Denison, TX",
+          "item": "https://www.concepthealthclinic.com/geriatric-medicine-denison-tx"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.concepthealthclinic.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between Internal Medicine and Geriatric Medicine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Internal Medicine focuses on adult healthcare, including the prevention, evaluation and management of medical conditions. Geriatric Medicine provides additional expertise in the complex medical and functional needs of older adults."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Concept Health Clinic see adults who are not seniors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Concept Health Clinic provides General Adult Internal Medicine as well as specialized Geriatric Medicine appointments for patients in Denison, Texas and surrounding communities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to have multiple medical conditions to see a geriatric physician?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. Geriatric Medicine can be helpful for a variety of age-related medical concerns. Whether a consultation is appropriate depends on the patient's individual needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can geriatric care help with falls or mobility concerns?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Geriatric evaluation can consider medical and functional factors associated with falls and changes in mobility. Recommendations depend on the individual's circumstances."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I bring a family member to my appointment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, absolutely! You are welcome to bring a family member or caregiver to your appointment for support, comfort, and assistance in discussing your healthcare needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Concept Health Clinic provide chronic disease management?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "General Adult Internal Medicine includes the evaluation and management of adult medical conditions. Contact the clinic to confirm availability for your specific healthcare needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I request an appointment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call Concept Health Clinic at (903) 600-2100 during business hours. You may also access the patient portal for available online services."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Concept Health Clinic accept my insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Please contact the clinic directly to confirm accepted insurance plans, coverage and billing arrangements before your appointment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do in a medical emergency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 911 or seek immediate emergency medical care. The clinic website and ordinary email are not emergency communication channels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you make home visits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Home health visits are available for eligible homebound residents. Call (903) 600-2100 to ask whether you or a family member qualifies and how to arrange one."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- Graceful-degradation guard: if JS is off, reveal everything -->
+<noscript>
+<style>
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+      #preloader { display: none !important; }
+    </style>
+</noscript>
+<!-- Accessibility preferences are applied before first paint so the page
+         never flashes the wrong text size or contrast. js/accessibility.js
+         reads the same two classes and wires up the toggle buttons. -->
+<script>
+      (function(){
+        try {
+          var d = document.documentElement;
+          var size = localStorage.getItem('chc:text-size') || (localStorage.getItem('chc:text-lg') === '1' ? 'large' : 'standard'); if (size === 'large' || size === 'extra') { d.classList.add('text-lg'); d.setAttribute('data-text-size', size); }
+          if (localStorage.getItem('chc:contrast') === '1') d.classList.add('contrast-high');
+        } catch (e) {}
+      })();
+    </script>
+<link crossorigin="" href="https://cdnjs.cloudflare.com" rel="preconnect"/>
+<link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
+<link href="css/home-reveal.min.css?v=15e4ac7a7c" rel="stylesheet"/>
+<link href="css/home-3d.min.css?v=7b5529efc4" rel="stylesheet"/>
+</head>
+<body class="home-sticky-reveal home-3d">
+<!-- ====================================================================
+       ACCESSIBILITY: skip link
+       ==================================================================== -->
+<a class="skip-link" href="#main">Skip to main content</a>
+<!-- Scroll progress rail -->
+<div aria-hidden="true" class="scroll-progress" id="scrollProgress"></div>
+<!-- ====================================================================
+       TOP BAR NAP + live open status
+       ==================================================================== -->
+<div class="topbar">
+<div class="container">
+<div class="topbar__inner">
+<div class="topbar__group">
+<a class="topbar__item" href="tel:+19036002100">
+<i aria-hidden="true" class="fa-solid fa-phone"></i>
+<span>(903) 600-2100</span>
+</a><span class="clinic-fax">Fax: (903) 205-8034</span>
+</div>
+<div class="topbar__group topbar__group--right">
+<div aria-label="Reading preferences" class="pref-controls" role="group">
+<div aria-label="Text size" class="text-size-options" role="group"><span class="text-size-caption">Text size</span><button aria-label="Standard text size" aria-pressed="true" class="text-size-choice" data-text-size-choice="standard" title="Standard text size" type="button"><span aria-hidden="true">A</span></button><button aria-label="Large text size" aria-pressed="false" class="text-size-choice" data-text-size-choice="large" title="Large text size" type="button"><span aria-hidden="true">A</span></button><button aria-label="Extra-large text size" aria-pressed="false" class="text-size-choice" data-text-size-choice="extra" title="Extra-large text size" type="button"><span aria-hidden="true">A</span></button></div>
+<button aria-label="High contrast" aria-pressed="false" class="pref-toggle" data-toggle-contrast="" type="button">
+<i aria-hidden="true" class="fa-solid fa-circle-half-stroke"></i>
+<span class="pref-toggle__label">Contrast</span>
+<span aria-hidden="true" class="pref-toggle__state">Off</span>
+</button>
+</div>
+<span class="topbar__item" data-open-status="">
+<i aria-hidden="true" class="fa-solid fa-circle-check"></i>
+            Mon–Fri 9–5 · Sat 9–1 CST
+          </span>
+</div>
+</div>
+</div>
+</div>
+<!-- ====================================================================
+       NAVBAR glass, sticky, with persistent Call CTA
+       ==================================================================== -->
+<header class="site-nav" id="siteNav">
+<div class="container">
+<div class="site-nav__inner">
+<a aria-label="Concept Health Clinic home" class="brand" href="#home">
+<span aria-hidden="true" class="brand__mark">
+<img alt="" decoding="async" height="26" src="assets/logo-mark.webp" width="26"/>
+</span>
+<span class="brand__text">
+<span class="brand__name">Concept Health Clinic</span>
+<span class="brand__tag">Internal &amp; Geriatric Medicine</span>
+</span>
+</a>
+<nav aria-label="Primary" class="nav-desktop">
+<ul class="nav-list">
+<li><a class="nav-link" data-spy="" href="#home">Home</a></li>
+<li><a class="nav-link" href="about.html" target="_self">About</a></li>
+<li><a class="nav-link" href="rafay-latif.html">Rafay Latif</a></li>
+<li><a class="nav-link" href="internal-medicine-denison-tx.html">Internal Medicine</a></li>
+<li><a class="nav-link" href="geriatric-medicine-denison-tx.html">Geriatric Medicine</a></li>
+<li class="resources-menu"><details><summary class="nav-link">Resources</summary><div class="resources-menu__links"><a href="patient-resources.html">Patient Resources</a><a href="common-geriatric-syndrome.html">Common Geriatric Syndrome</a></div></details></li>
+<li><a class="nav-link" data-spy="" href="#faq">FAQs</a></li>
+<li><a class="nav-link" href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<div class="nav-actions">
+<a class="btn btn-glass-primary btn-nav-book d-none d-lg-inline-flex" href="https://mycw263.ecwcloud.com/portal32043/jsp/100mp/login_otp.jsp" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fa-regular fa-calendar-check"></i><span> Book an appointment</span>
+</a>
+<a aria-label="Access the patient portal (opens in a new tab)" class="btn btn-glass-ghost btn-nav-portal d-none d-lg-inline-flex" href="https://mycw263.ecwcloud.com/portal32043/jsp/100mp/login_otp.jsp" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fa-solid fa-user-lock"></i><span> Access Patient Portal</span>
+</a>
+<a aria-label="Book an appointment through the patient portal" class="btn btn-glass-primary btn-sm d-lg-none" href="https://mycw263.ecwcloud.com/portal32043/jsp/100mp/login_otp.jsp" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fa-regular fa-calendar-check"></i><span> Book</span>
+</a>
+<button aria-controls="navMobile" aria-expanded="false" aria-label="Open navigation menu" class="nav-toggle" id="navToggle" type="button">
+<span></span><span></span><span></span>
+</button>
+</div>
+</div>
+</div>
+<div class="nav-signature"><span>The Art of Personalized Medicine.</span><span>Strong Today. Independent Tomorrow</span></div>
+</header>
+<!-- Mobile drawer -->
+<div aria-hidden="true" class="nav-mobile" id="navMobile">
+<nav aria-label="Mobile primary">
+<ul>
+<li><a href="#home">Home <i aria-hidden="true" class="fa-solid fa-chevron-right"></i></a></li>
+<li><a href="about.html" target="_self">About the Clinic <i aria-hidden="true" class="fa-solid fa-chevron-right"></i></a></li>
+<li><a href="#mission">Mission, Vision &amp; Values <i aria-hidden="true" class="fa-solid fa-chevron-right"></i></a></li>
+<li><a href="rafay-latif.html">Meet Rafay Latif <i aria-hidden="true" class="fa-solid fa-chevron-right"></i></a></li>
+<li><a href="internal-medicine-denison-tx.html">Internal Medicine <i aria-hidden="true" class="fa-solid fa-chevron-right"></i></a></li>
+<li><a href="geriatric-medicine-denison-tx.html">Geriatric Medicine <i aria-hidden="true" class="fa-solid fa-chevron-right"></i></a></li>
+<li><a href="#journey">Your Care Journey <i aria-hidden="true" class="fa-solid fa-chevron-right"></i></a></li>
+<li><a href="patient-resources.html">Patient Resources <i aria-hidden="true" class="fa-solid fa-chevron-right"></i></a></li><li><a href="common-geriatric-syndrome.html">Common Geriatric Syndrome</a></li>
+<li><a href="#faq">FAQs <i aria-hidden="true" class="fa-solid fa-chevron-right"></i></a></li>
+<li><a href="contact.html">Contact &amp; Appointments <i aria-hidden="true" class="fa-solid fa-chevron-right"></i></a></li>
+</ul>
+<div class="d-grid gap-2">
+<a class="btn btn-glass-primary justify-content-center" href="https://mycw263.ecwcloud.com/portal32043/jsp/100mp/login_otp.jsp" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fa-regular fa-calendar-check"></i> Book an appointment
+        </a>
+<a class="btn btn-glass-ghost justify-content-center" href="#contact">
+<i aria-hidden="true" class="fa-regular fa-message"></i> Request an Appointment
+        </a>
+</div>
+</nav>
+</div>
+<main id="main">
+<!-- ==================================================================
+         HERO
+         ================================================================== -->
+<section aria-labelledby="hero-title" class="hero" id="home">
+<span aria-hidden="true" class="hero__blob hero__blob--a"></span>
+<span aria-hidden="true" class="hero__blob hero__blob--b"></span>
+<span aria-hidden="true" class="hero__blob hero__blob--c"></span>
+<div class="container"><figure class="clinic-hero-banner"><img alt="Concept Health Clinic, Internal and Geriatric Medicine, building exterior" decoding="async" fetchpriority="high" height="878" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 1279px) calc(100vw - 80px), 1184px" src="assets/clinic-building-1200.webp" srcset="assets/clinic-building-640.webp 640w, assets/clinic-building-1200.webp 1200w, assets/clinic-building-1792.webp 1792w" width="1792"/></figure>
+<div class="row align-items-center g-5">
+<div class="col-lg-6">
+<p class="eyebrow">
+<span aria-hidden="true" class="dot"></span>
+              Internal Medicine &amp; Geriatric Care · Denison, Texas
+            </p>
+<h1 id="hero-title">Care that understands you, at every stage of adult life.</h1>
+<p class="hero__sub">Comprehensive Adult Care. Specialized Geriatric Expertise.</p>
+<p class="hero__copy">Concept Health Clinic offers <a href="#internal-medicine">internal medicine</a> and specialized <a href="#geriatric-medicine">geriatric medicine</a> in Denison, serving adults and older adults across Grayson County. Led by <strong>Rafay Latif, MD, MHA.</strong></p>
+<p class="hero__copy">
+              From preventive care and chronic condition management to the complex healthcare needs
+              that can accompany aging, our approach combines clinical experience, evidence-based
+              medicine, and compassionate attention to your individual needs.
+              <strong>Because your health deserves care that sees the whole person.</strong>
+</p>
+<div class="hero__cta">
+<a class="btn btn-glass-ghost btn-lg" href="#specialties">
+<i aria-hidden="true" class="fa-solid fa-stethoscope"></i> Explore Our Services
+              </a>
+</div>
+<div class="hero__trust">
+<span class="hero__trust-item"><i aria-hidden="true" class="fa-solid fa-certificate"></i> Board-certified in Internal &amp; Geriatric Medicine</span>
+<span class="hero__trust-item"><i aria-hidden="true" class="fa-solid fa-clock-rotate-left"></i> 25+ years of clinical experience</span>
+<span class="hero__trust-item"><i aria-hidden="true" class="fa-solid fa-user-check"></i> Accepting new patients</span>
+<span><i aria-hidden="true" class="fa-solid fa-house-medical"></i> Home visits for eligible homebound residents</span></div>
+<span aria-hidden="true" class="hero__scroll-hint">
+<span class="mouse"></span> Scroll to meet your physician
+            </span>
+</div>
+<div class="col-lg-6">
+<div class="hero-visual">
+<div aria-hidden="true" class="hero-depth-scene">
+<span class="depth-orbit"></span>
+<span class="depth-orb depth-orb--mint"></span>
+<span class="depth-orb depth-orb--emerald"></span>
+<span class="depth-tile"><i class="fa-solid fa-heart-pulse"></i></span>
+</div>
+<div class="hero-card glass">
+<div class="hero-card__img">
+<img alt="Rafay Latif, MD, MHA board-certified Internal Medicine and Geriatric Medicine physician at Concept Health Clinic in Denison, Texas" decoding="async" fetchpriority="auto" height="922" loading="lazy" sizes="(max-width: 991px) 92vw, 46vw" src="assets/dr-rafay-hero.webp" srcset="assets/dr-rafay-hero-sm.webp 585w,
+                            assets/dr-rafay-hero.webp 900w" width="900"/>
+<div class="hero-card__badge glass">
+<i aria-hidden="true" class="fa-solid fa-user-doctor"></i>
+<div>
+<strong>Rafay Latif, MD, MHA</strong>
+<span>Internal Medicine &amp; Geriatric Medicine</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================================================================
+         TRUST MARQUEE
+         ================================================================== -->
+<div class="home-scroll-panels">
+<div aria-hidden="true" class="marquee">
+<div class="marquee__track">
+<span class="marquee__item"><i class="fa-solid fa-shield-heart"></i> Board-Certified Internal Medicine</span>
+<span class="marquee__item"><i class="fa-solid fa-person-cane"></i> Specialized Geriatric Medicine</span>
+<span class="marquee__item"><i class="fa-solid fa-hospital"></i> 25 Years Hospital Experience</span>
+<span class="marquee__item"><i class="fa-solid fa-graduation-cap"></i> Columbia University MHA</span>
+<span class="marquee__item"><i class="fa-solid fa-book-medical"></i> StatPearls Geriatric Editor-in-Chief</span>
+<span class="marquee__item"><i class="fa-solid fa-house-medical"></i> Transitions of Care</span>
+<span class="marquee__item"><i class="fa-solid fa-pills"></i> Medication &amp; Polypharmacy Review</span>
+<span class="marquee__item"><i class="fa-solid fa-shoe-prints"></i> Falls Risk Evaluation</span>
+<!-- Duplicated for a seamless loop -->
+<span class="marquee__item"><i class="fa-solid fa-shield-heart"></i> Board-Certified Internal Medicine</span>
+<span class="marquee__item"><i class="fa-solid fa-person-cane"></i> Specialized Geriatric Medicine</span>
+<span class="marquee__item"><i class="fa-solid fa-hospital"></i> 25 Years Hospital Experience</span>
+<span class="marquee__item"><i class="fa-solid fa-graduation-cap"></i> Columbia University MHA</span>
+<span class="marquee__item"><i class="fa-solid fa-book-medical"></i> StatPearls Geriatric Editor-in-Chief</span>
+<span class="marquee__item"><i class="fa-solid fa-house-medical"></i> Transitions of Care</span>
+<span class="marquee__item"><i class="fa-solid fa-pills"></i> Medication &amp; Polypharmacy Review</span>
+<span class="marquee__item"><i class="fa-solid fa-shoe-prints"></i> Falls Risk Evaluation</span>
+</div>
+</div>
+<!-- ==================================================================
+         ABOUT "A More Personal Approach"
+         ================================================================== -->
+<section aria-labelledby="about-title" class="section" id="about">
+<div class="container">
+<div class="row g-5 align-items-center">
+<div class="col-lg-6" data-reveal="left">
+<p class="eyebrow"><span aria-hidden="true" class="dot"></span> A more personal approach</p>
+<h2 class="mb-4" id="about-title">
+              Healthcare should never feel like a <span class="title-underline">one-size-fits-all</span>.
+            </h2>
+<p class="lead-soft">
+              At Concept Health Clinic, we recognize that every patient brings a unique medical
+              history, personal goals, and individual concerns.
+            </p>
+<p>
+              Our approach goes beyond addressing immediate symptoms. We consider your overall
+              health, daily functioning, long-term needs, and the factors that matter most to your
+              quality of life. Whether you are seeking routine adult medical care or specialized
+              support for age-related health concerns, we aim to make your healthcare experience
+              informative, respectful, and centered around you.
+            </p>
+</div>
+<div class="col-lg-6" data-reveal="right">
+<div class="about-media">
+<img alt="Rafay Latif, MD, MHA, the Internal Medicine and Geriatric Medicine physician at Concept Health Clinic in Denison, Texas" class="about-media__img" decoding="async" height="675" loading="lazy" sizes="(max-width: 991px) 92vw, 46vw" src="assets/dr-rafay-about.webp" srcset="assets/dr-rafay-about-sm.webp 585w, assets/dr-rafay-about.webp 900w" width="900"/>
+</div>
+<div class="stats-grid mt-4">
+<div class="stat glass">
+<div class="stat__num"><span data-count="25">25</span><span class="suffix">+</span></div>
+<div class="stat__label">Years of clinical experience</div>
+</div>
+<div class="stat glass">
+<div class="stat__num"><span data-count="2">2</span><span class="suffix">×</span></div>
+<div class="stat__label">Board certifications</div>
+</div>
+<div class="stat glass">
+<div class="stat__num"><span data-count="60">60</span><span class="suffix">min</span></div>
+<div class="stat__label">First-visit conversations</div>
+</div>
+<div class="stat glass">
+<div class="stat__num"><span data-count="7">7</span><span class="suffix">days</span></div>
+<div class="stat__label">Post-hospital follow-up</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================================================================
+         MISSION · VISION · VALUES
+         The philosophical core of the practice. Placed immediately after the
+         About narrative so a first-time visitor reads *why* the clinic exists
+         before they read *what* it offers.
+         ================================================================== -->
+<section aria-labelledby="mission-title" class="section surface-navy mission" id="mission">
+<span aria-hidden="true" class="mission__glow mission__glow--a"></span>
+<span aria-hidden="true" class="mission__glow mission__glow--b"></span>
+<div class="container">
+<div class="section-head" data-glass-intro="">
+<p class="eyebrow"><span aria-hidden="true" class="dot"></span> Our mission, vision &amp; values</p>
+<h2 id="mission-title">Healthcare Built Around People, Not Just Conditions.</h2>
+<p style="color:rgba(255,255,255,.72)">
+            Every appointment, every call, and every decision we help you make is guided by three commitments: why we exist, where we're headed, and how we show up for you along the way.
+          </p>
+</div>
+<!-- Mission + Vision -->
+<div class="row g-4 mb-4 mission-cards" data-reveal-group="">
+<div class="col-lg-6">
+<article class="principle principle--mission glass glass--dark card-lift">
+<div class="principle__header"><div class="principle__icon">
+<i aria-hidden="true" class="fa-solid fa-bullseye"></i>
+</div>
+<span class="principle__label">Mission</span></div>
+<ul class="principle__points">
+<li><i aria-hidden="true" class="fa-solid fa-check"></i> Compassionate, evidence-based care</li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i> Health, independence and quality of life</li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i> Care at every stage of life</li>
+</ul>
+</article>
+</div>
+<div class="col-lg-6">
+<article class="principle principle--vision glass glass--dark card-lift">
+<div class="principle__header"><div class="principle__icon principle__icon--aqua">
+<i aria-hidden="true" class="fa-solid fa-binoculars"></i>
+</div>
+<span class="principle__label">Vision</span></div>
+<h3 class="principle__title">
+                To be North Texas' most trusted destination for personalized adult and senior
+                healthcare.
+              </h3>
+<p class="principle__note">
+                Trusted, personalized care for North Texas adults and seniors.
+              </p>
+</article>
+</div>
+</div>
+<!-- Values -->
+<div class="values-head" data-reveal="up">
+<span aria-hidden="true" class="values-head__rule"></span>
+<h3>Our Values</h3>
+<span aria-hidden="true" class="values-head__rule"></span>
+</div>
+<div class="values-grid" data-reveal-group="">
+<div class="value-card glass glass--dark">
+<i aria-hidden="true" class="fa-solid fa-hand-holding-heart"></i>
+<h4>Compassion</h4>
+<p>We start with empathy, dignity and respect every visit, every conversation.</p>
+</div>
+<div class="value-card glass glass--dark">
+<i aria-hidden="true" class="fa-solid fa-scale-balanced"></i>
+<h4>Integrity</h4>
+<p>Honest communication and transparent decisions, even when the news isn't simple.</p>
+</div>
+<div class="value-card glass glass--dark">
+<i aria-hidden="true" class="fa-solid fa-award"></i>
+<h4>Excellence</h4>
+<p>Evidence-based medicine, sound clinical judgment and continuous learning.</p>
+</div>
+<div class="value-card glass glass--dark">
+<i aria-hidden="true" class="fa-solid fa-handshake-angle"></i>
+<h4>Partnership</h4>
+<p>We work with you, your family and your other clinicians as one team.</p>
+</div>
+<div class="value-card glass glass--dark">
+<i aria-hidden="true" class="fa-solid fa-heart"></i>
+<h4>Respect</h4>
+<p>Your priorities, preferences and pace set the agenda never a template.</p>
+</div>
+<div class="value-card glass glass--dark">
+<i aria-hidden="true" class="fa-solid fa-shield-heart"></i>
+<h4>Prevention</h4>
+<p>We look ahead: screenings, lifestyle and early action before problems grow.</p>
+</div>
+<div class="value-card glass glass--dark">
+<i aria-hidden="true" class="fa-solid fa-person-walking"></i>
+<h4>Independence</h4>
+<p>We plan for it, track it, and protect it.</p>
+</div>
+<div class="value-card glass glass--dark">
+<i aria-hidden="true" class="fa-solid fa-lightbulb"></i>
+<h4>Innovation</h4>
+<p>Quality improvement and modern care models, applied where they genuinely help.</p>
+</div>
+<div class="value-card glass glass--dark">
+<i aria-hidden="true" class="fa-solid fa-user-doctor"></i>
+<h4>Patient Care First</h4>
+<p>Every decision begins with what is best for the patient in the room.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================================================================
+         SPECIALTIES
+         ================================================================== -->
+<section aria-labelledby="specialties-title" class="section surface-sage" id="specialties">
+<div class="container">
+<div class="section-head" data-glass-intro="">
+<p class="eyebrow"><span aria-hidden="true" class="dot"></span> Our medical specialties</p>
+<h2 id="specialties-title">Comprehensive Care Designed Around Your Needs</h2>
+<p>Two specialties, one continuous relationship. Care that follows you through every stage of adult life and adapts as your needs change.</p>
+</div>
+<div class="row g-4 mb-4" data-reveal-group="">
+<div class="col-lg-6" id="internal-medicine">
+<article class="svc-card glass card-lift">
+<div class="svc-card__icon"><i aria-hidden="true" class="fa-solid fa-stethoscope"></i></div>
+<h3>General Adult Internal Medicine</h3>
+<p>
+                Comprehensive medical care focused on adult health, preventive care, the evaluation
+                and management of medical conditions, and ongoing wellness. Our approach emphasizes
+                understanding your medical history, identifying health concerns, and developing
+                appropriate care plans based on your individual needs.
+              </p>
+<ul class="svc-card__list">
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Preventive healthcare and recommended screenings</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Chronic disease management: Hypertension, Diabetes, Cholesterol and COPD</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Comprehensive medical evaluation for overlapping symptoms</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Medication review and ongoing adult healthcare</span></li>
+</ul>
+</article>
+</div>
+<div class="col-lg-6" id="geriatric-medicine">
+<article class="svc-card glass card-lift">
+<div class="svc-card__icon svc-card__icon--navy"><i aria-hidden="true" class="fa-solid fa-person-cane"></i></div>
+<h3>Specialized Geriatric Medicine</h3>
+<p>
+                As healthcare needs evolve with age, medical care often requires a more comprehensive
+                perspective. Our geriatric focus addresses the complex interaction of medical
+                conditions, medications, mobility, functional independence, and overall well-being.
+              </p>
+<ul class="svc-card__list">
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Comprehensive geriatric assessment</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Frailty prevention and falls risk evaluation</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Complex chronic conditions and polypharmacy review</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Transition and goal of Care along with advance planning.</span></li>
+</ul>
+</article>
+</div>
+</div>
+<!-- Service detail grid: the H3/H4 layer for SEO depth -->
+<div class="row g-3" data-reveal-group="" id="internal-medicine-detail">
+<div class="col-md-6 col-xl-4">
+<div class="tile glass card-lift h-100">
+<div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-shield-heart"></i></div>
+<h4 class="h6">Preventive Healthcare</h4>
+<p>Health-risk assessments, recommended screenings, lifestyle factors and preventive planning before problems announce themselves.</p>
+</div>
+</div>
+<div class="col-md-6 col-xl-4" id="geriatric-medicine-detail">
+<div class="tile glass card-lift h-100">
+<div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-heart-pulse"></i></div>
+<h4 class="h6">Chronic Disease Management</h4>
+<p>Regular monitoring, treatment adjustments and informed decision-making for long-term conditions.</p>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="tile glass card-lift h-100">
+<div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-magnifying-glass-chart"></i></div>
+<h4 class="h6">Comprehensive Evaluation</h4>
+<p>When symptoms overlap or don't fit one diagnosis, we look at the whole picture history, medications, exam and diagnostics.</p>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="tile glass card-lift h-100">
+<div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-pills"></i></div>
+<h4 class="h6">Medication Review</h4>
+<p>How your medicines work together, whether doses still fit, and whether anything can safely be simplified.</p>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="tile glass card-lift h-100">
+<div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-shoe-prints"></i></div>
+<h4 class="h6">Falls Risk Evaluation</h4>
+<p>Medical, functional and medication-related risk factors assessed together, with practical prevention strategies.</p>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="tile glass card-lift h-100">
+<div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-dumbbell"></i></div>
+<h4 class="h6">Frailty Prevention</h4>
+<p>Helping older adults maintain strength, balance, and confidence to enjoy everyday moments, stay independent, and live life with dignity.</p>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="tile glass card-lift h-100">
+<div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-house-medical"></i></div>
+<h4 class="h6">Transitions of Care</h4>
+<p>Continuity between hospital, home and rehabilitation with medication information that actually matches reality.</p>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="tile glass card-lift h-100">
+<div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-hand-holding-heart"></i></div>
+<h4 class="h6">Goals of Care</h4>
+<p>Thoughtful conversations about what matters most, so future decisions reflect your values not assumptions.</p>
+</div>
+</div>
+<div class="col-md-6 col-xl-4"><div class="tile glass card-lift h-100"><div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-house-medical"></i></div><h4 class="h6">Home health visits</h4><p>Care at home for eligible homebound residents. Call to ask whether you or a family member qualifies.</p></div></div></div>
+<!-- Internal linking block: reinforces topical relationships between the
+             two service clusters and gives crawlers descriptive anchor text. -->
+<div class="row g-3 mt-4" data-reveal-group="">
+<div class="col-md-6">
+<div class="tile glass" style="border-left:3px solid var(--green)">
+<h4 class="h6 mb-2">Related reading</h4>
+<ul class="footer-links" style="gap:8px">
+<li><a href="#geriatric-medicine" style="color:var(--green-deep)"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Does an older adult need a geriatrician?</a></li>
+<li><a href="#journey" style="color:var(--green-deep)"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> What happens at a comprehensive first visit</a></li>
+<li><a href="#faq" style="color:var(--green-deep)"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Internal Medicine vs Geriatric Medicine</a></li>
+</ul>
+</div>
+</div>
+<div class="col-md-6">
+<div class="tile glass" style="border-left:3px solid var(--navy)">
+<h4 class="h6 mb-2">Common starting points</h4>
+<ul class="footer-links" style="gap:8px">
+<li><a href="#physician" style="color:var(--green-deep)"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Meet Rafay Latif, MD, MHA</a></li>
+<li><a href="#faq" style="color:var(--green-deep)"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Preparing for your appointment</a></li>
+<li><a href="#contact" style="color:var(--green-deep)"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Insurance, hours and location</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================================================================
+         CARE JOURNEY sticky 3D scroll
+         ================================================================== -->
+<section aria-labelledby="journey-title" class="section" id="journey">
+<div class="container">
+<div class="section-head" data-glass-intro="">
+<p class="eyebrow"><span aria-hidden="true" class="dot"></span> Your care journey</p>
+<h2 id="journey-title">We go beyond treating conditions to understanding people.</h2>
+<p>We believe effective healthcare begins with listening, continues through informed clinical decisions, and respects the individual needs of every patient. Here is exactly how that looks in practice.</p>
+</div>
+<div class="journey journey--sequence">
+<div class="journey__steps">
+<article class="journey__step" data-journey-step="" data-step="1" tabindex="0">
+<span class="journey__step-label">Step 01 · Understanding</span>
+<h3>We listen</h3>
+<p>We start with your medical history and what's on your mind today. Not a checklist, but a real conversation, because that's where the most important details tend to surface.</p>
+</article>
+<article class="journey__step" data-journey-step="" data-step="2" tabindex="0">
+<span class="journey__step-label">Step 02 · Prevention</span>
+<h3>We plan ahead</h3>
+<p>We discuss preventive healthcare and long-term wellness openly, including which screenings are due, which lifestyle factors matter most for you, and which goals to focus on over the next 12 months</p>
+</article>
+<article class="journey__step" data-journey-step="" data-step="3" tabindex="0">
+<span class="journey__step-label">Step 03 · Management</span>
+<h3>We support what's ongoing</h3>
+<p>Ongoing medical conditions get appropriate, consistent management with treatment adjusted when the evidence, or your circumstances, change.</p>
+</article>
+<article class="journey__step" data-journey-step="" data-step="4" tabindex="0">
+<span class="journey__step-label">Step 04 · Function</span>
+<h3>We protect independence</h3>
+<p>As patients age, mobility and functional health matter as much as lab values. We consider both, because independence is a medical outcome too.</p>
+</article>
+<article class="journey__step" data-journey-step="" data-step="5" tabindex="0">
+<span class="journey__step-label">Step 05 · Partnership</span>
+<h3>We keep everyone informed</h3>
+<p>Informed decisions and clear communication with you, and with family or caregivers involved when appropriate and with your consent.</p>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================================================================
+         WHY CHOOSE
+         ================================================================== -->
+<section aria-labelledby="why-title" class="section surface-sage" id="why">
+<div class="container">
+<div class="section-head" data-glass-intro="">
+<p class="eyebrow"><span aria-hidden="true" class="dot"></span> Why patients choose us</p>
+<h2 id="why-title">Experience, Compassion, and Clinical Excellence</h2>
+</div>
+<div class="row g-4" data-reveal-group="">
+<div class="col-md-6 col-xl-3">
+<div class="tile glass card-lift h-100">
+<div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-certificate"></i></div>
+<h3>Board-Certified Expertise</h3>
+<p>Led by a physician board-certified in Internal Medicine and Geriatric Medicine the two specialties adult care actually needs.</p>
+</div>
+</div>
+<div class="col-md-6 col-xl-3">
+<div class="tile glass card-lift h-100">
+<div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-hand-holding-heart"></i></div>
+<h3>Patient-Centered Care</h3>
+<p>Medical decisions informed by your health concerns, preferences, and personal goals not by a template.</p>
+</div>
+</div>
+<div class="col-md-6 col-xl-3">
+<div class="tile glass card-lift h-100">
+<div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-clock-rotate-left"></i></div>
+<h3>Extensive Experience</h3>
+<p>25+ years of hospital-based clinical experience across academic centers, VA settings and community hospitals.</p>
+</div>
+</div>
+<div class="col-md-6 col-xl-3">
+<div class="tile glass card-lift h-100">
+<div class="tile__icon"><i aria-hidden="true" class="fa-solid fa-diagram-project"></i></div>
+<h3>A Comprehensive Perspective</h3>
+<p>Care informed by experience in medical education, healthcare leadership, and quality improvement.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================================================================
+         PHYSICIAN
+         ================================================================== -->
+<section aria-labelledby="physician-title" class="section physician" id="physician">
+<div class="container">
+<div class="row g-5 align-items-center">
+<div class="col-lg-5" data-reveal="left">
+<div class="physician__photo">
+<img alt="Portrait of Rafay Latif, MD, MHA, board-certified in Internal Medicine and Geriatric Medicine" decoding="async" height="920" loading="lazy" sizes="(max-width: 991px) 92vw, 40vw" src="assets/dr-rafay-latif.webp" srcset="assets/dr-rafay-latif-sm.webp 520w, assets/dr-rafay-latif.webp 800w" width="800"/>
+<div class="physician__photo-caption">
+<strong>Rafay Latif, MD, MHA</strong>
+<span>Internal Medicine &amp; Geriatric Medicine · Denison, Texas</span>
+</div>
+</div>
+<p class="small text-muted-soft mt-3 mb-0">
+<i aria-hidden="true" class="fa-solid fa-circle-check me-1 text-green"></i>
+              Rafay Latif, MD, MHA · Gateway Central
+            </p>
+</div>
+<div class="col-lg-7" data-reveal="right">
+<p class="eyebrow"><span aria-hidden="true" class="dot"></span> Meet your physician</p>
+<h2 id="physician-title">A Physician, A Healthcare Leader and An Educator.</h2>
+<p class="lead-soft">
+              Rafay Latif is a board-certified Internal Medicine and Geriatric Medicine physician
+              with 25+ years of experience in hospital-based medicine.
+            </p>
+<p>
+              His professional background includes clinical practice in academic medical centers,
+              Veterans Affairs healthcare settings, and community hospitals, as well as leadership
+              roles in hospital medicine and medical education. With postgraduate training in
+              Internal Medicine and Geriatric Medicine and a Master of Health Administration from
+              Columbia University, Rafay Latif brings a comprehensive perspective to patient care.
+            </p>
+<div class="timeline">
+<div class="timeline__item">
+<strong>Geriatric Medicine Fellowship</strong>
+<span>Northwell Health / Zucker School of Medicine at Hofstra University Manhasset, New York</span>
+</div>
+<div class="timeline__item">
+<strong>Internal Medicine Residency</strong>
+<span>Columbia University – Harlem Hospital Center New York, New York</span>
+</div>
+<div class="timeline__item">
+<strong>Master of Health Administration</strong>
+<span>Columbia University</span>
+</div>
+<div class="timeline__item">
+<strong>Former Chief Hospitalist</strong>
+<span>Harlem Hospital Center hospital medicine leadership and clinical care</span>
+</div>
+</div>
+<div class="d-flex flex-wrap gap-3 mt-4">
+<a class="btn btn-glass-outline" href="#journey">
+<i aria-hidden="true" class="fa-solid fa-route"></i> See Our Approach to Care
+              </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================================================================
+         NEW PATIENT OFFER + COUNTDOWN
+         ================================================================== -->
+<section aria-labelledby="offer-title" class="section section--tight" id="offer">
+<div class="container">
+<div class="offer surface-navy glass glass--dark" data-reveal="scale">
+<div class="row g-5 align-items-center">
+<div class="col-lg-7">
+<p class="eyebrow"><span aria-hidden="true" class="dot"></span> New patient welcome</p>
+<h2 id="offer-title">Start with a conversation.</h2>
+<p style="color:rgba(255,255,255,.8)">
+                Every new patient begins with a thoughtful, unhurried first visit. We take time to
+                understand your medical history, review your medications, discuss your health goals,
+                and create a clear, personalized care plan. No unnecessary pressure just
+                compassionate guidance and a better understanding of your health.
+              </p>
+<ul class="checklist mt-4">
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>45–60 minute comprehensive first visit</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Full medication and supplement review</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Falls, frailty and mobility screening for older adults</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Written care plan and clear next steps</span></li>
+</ul>
+</div>
+<div class="col-lg-5">
+<div class="text-lg-end">
+<a class="btn btn-glass-primary btn-lg w-100" href="#contact">
+<i aria-hidden="true" class="fa-regular fa-calendar-check"></i> Request an Appointment
+                </a>
+<a class="btn btn-glass-ghost w-100 mt-2" href="#contact">
+<i aria-hidden="true" class="fa-regular fa-message"></i> Send a general inquiry
+                </a>
+<p class="small mt-3 mb-0" style="color:rgba(255,255,255,.5)">
+<i aria-hidden="true" class="fa-solid fa-circle-info me-1"></i>
+                  Availability varies by week. Calling is the only way to confirm a specific slot.
+                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================================================================
+         PATIENT RESOURCES + FAQ
+         ================================================================== -->
+<section aria-labelledby="faq-title" class="section" id="faq">
+<div class="container">
+<div class="row g-5">
+<div class="col-lg-5" data-reveal="left">
+<p class="eyebrow"><span aria-hidden="true" class="dot"></span> Patient resources</p>
+<h2 id="faq-title">Helpful Information for Your Healthcare Journey</h2>
+<p>
+              We want patients to feel informed and prepared when seeking medical care. This section
+              covers the patient portal, appointment preparation, and the questions people ask us
+              most often.
+            </p>
+<div class="glass" style="padding:26px; border-radius:var(--r-lg); margin:26px 0">
+<h3 class="h6 mb-2"><i aria-hidden="true" class="fa-solid fa-lock me-2 text-green"></i>Patient Portal</h3>
+<p class="small mb-3">
+                Our online patient portal provides secure access to the patient services enabled by
+                Concept Health Clinic. Use the portal to sign in and review the features available for
+                your account.
+              </p>
+<a class="btn btn-glass-navy btn-sm" href="https://mycw263.ecwcloud.com/portal32043/jsp/100mp/login_otp.jsp" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square"></i> Access Patient Portal
+              </a>
+<p class="small text-muted-soft mt-3 mb-0">
+                External patient portal. Available features depend on the clinic's portal configuration.
+              </p>
+</div>
+<div class="glass" style="padding:26px; border-radius:var(--r-lg)">
+<h3 class="h6 mb-3"><i aria-hidden="true" class="fa-solid fa-briefcase-medical me-2 text-green"></i>Preparing for Your Appointment</h3>
+<ul class="svc-card__list mb-0">
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>A government-issued photo ID</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Your insurance card, if applicable</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>A current list of medications and supplements</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Relevant medical records or recent test results</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Information about recent hospitalizations</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>A list of symptoms, concerns, or questions</span></li>
+<li><i aria-hidden="true" class="fa-solid fa-check"></i><span>Contact details of other clinicians involved in your care</span></li>
+</ul>
+<p class="small text-muted-soft mt-3 mb-0">
+                For geriatric appointments, information about recent falls, mobility changes, daily
+                functioning, or medication difficulties may also be helpful.
+              </p>
+</div>
+</div>
+<div class="col-lg-7" data-reveal="right">
+<h3 class="h5 mb-4">Frequently Asked Questions</h3>
+<div class="faq-list" id="faqList">
+<div class="faq-item is-open">
+<button class="faq-q" type="button">
+<span>What is the difference between Internal Medicine and Geriatric Medicine?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down"></i>
+</button>
+<div class="faq-a" style="max-height:400px">
+<div class="faq-a__inner">
+                    Internal Medicine focuses on adult healthcare, including the prevention,
+                    evaluation, and management of medical conditions. Geriatric Medicine provides
+                    additional expertise in the complex medical and functional needs of older adults.
+                  </div>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span>Does Concept Health Clinic see adults who are not seniors?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down"></i>
+</button>
+<div class="faq-a">
+<div class="faq-a__inner">
+                    Yes. Concept Health Clinic provides General Adult Internal Medicine as well as
+                    specialized Geriatric Medicine appointments. Adults of any age are welcome to
+                    inquire about Internal Medicine care.
+                  </div>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span>Do I need to have multiple medical conditions to see a geriatric physician?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down"></i>
+</button>
+<div class="faq-a">
+<div class="faq-a__inner">
+                    Not necessarily. Geriatric Medicine can be helpful for a variety of age-related
+                    medical concerns. Whether a consultation is appropriate depends on the patient's
+                    individual needs.
+                  </div>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span>Can geriatric care help with falls or mobility concerns?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down"></i>
+</button>
+<div class="faq-a">
+<div class="faq-a__inner">
+                    Geriatric evaluation can consider medical and functional factors associated with
+                    falls and changes in mobility. Recommendations depend on the individual's
+                    circumstances. <a href="#geriatric-medicine">Learn more about geriatric care</a>.
+                  </div>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span>Can I bring a family member to my appointment?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down"></i>
+</button>
+<div class="faq-a">
+<div class="faq-a__inner">
+                    Yes, absolutely! You are welcome to bring a family member or caregiver to your
+                    appointment for support, comfort, and assistance in discussing your healthcare
+                    needs.
+                  </div>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span>Does the clinic provide chronic disease management?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down"></i>
+</button>
+<div class="faq-a">
+<div class="faq-a__inner">
+                    General Adult Internal Medicine includes the evaluation and management of adult
+                    medical conditions. Contact the clinic to confirm availability for your specific
+                    healthcare needs.
+                  </div>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span>How do I request an appointment?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down"></i>
+</button>
+<div class="faq-a">
+<div class="faq-a__inner">
+                    Call Concept Health Clinic at <a href="tel:+19036002100">(903) 600-2100</a><span class="clinic-fax">Fax: (903) 205-8034</span> during
+                    business hours. You may also access the patient portal for available online
+                    services.
+                  </div>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span>Does Concept Health Clinic accept my insurance?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down"></i>
+</button>
+<div class="faq-a">
+<div class="faq-a__inner">
+                    Please contact the clinic directly to confirm accepted insurance plans, coverage,
+                    and billing arrangements before your appointment. Our front desk verifies plans
+                    over the phone.
+                  </div>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button">
+<span>What should I do in a medical emergency?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down"></i>
+</button>
+<div class="faq-a">
+<div class="faq-a__inner">
+<strong>Call 911 or seek immediate emergency medical care.</strong> The clinic
+                    website and ordinary email are not emergency communication channels.
+                  </div>
+</div>
+</div>
+<div class="faq-item"><button class="faq-q" type="button"><span>Do you make home visits?</span><i aria-hidden="true" class="fa-solid fa-chevron-down"></i></button><div class="faq-a"><div class="faq-a__inner">Home health visits are available for eligible homebound residents. Call (903) 600-2100 (Fax: (903) 205-8034) to ask whether you or a family member qualifies and how to arrange one.</div></div></div></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================================================================
+         CONTACT
+         ================================================================== -->
+<section aria-labelledby="contact-title" class="section surface-sage" id="contact">
+<div class="container">
+<div class="section-head" data-glass-intro="">
+<p class="eyebrow"><span aria-hidden="true" class="dot"></span> Contact &amp; appointments</p>
+<h2 id="contact-title">Let's take the next step in your healthcare journey</h2>
+<p>Looking for an Internal Medicine Doctor in Denison, TX, or a Geriatric Doctor in
+            Denison, TX? Call, write, or stop by and we
+            will find the right next step together.</p>
+</div>
+<div class="row g-4">
+<div class="col-lg-5" data-reveal="left">
+<div class="contact-card glass">
+<h3 class="h5 mb-3">Visit, Call, Write or Text Us at:</h3>
+<div class="contact-row">
+<div class="contact-row__icon"><i aria-hidden="true" class="fa-solid fa-location-dot"></i></div>
+<div>
+<strong>Clinic Address</strong>
+<p>Concept Health Clinic<br/>
+                    Gateway Central<br/>
+                    4616 US Highway 75, Suite 203 'A'<br/>
+                    Denison, Texas 75020</p>
+</div>
+</div>
+<div class="contact-row">
+<div class="contact-row__icon"><i aria-hidden="true" class="fa-solid fa-phone"></i></div>
+<div>
+<strong>Phone</strong>
+<a class="fw-bold" href="tel:+19036002100" style="font-size:1.02rem">(903) 600-2100</a><span class="clinic-fax">Fax: (903) 205-8034</span>
+</div>
+</div>
+<div class="contact-row">
+<div class="contact-row__icon"><i aria-hidden="true" class="fa-regular fa-envelope"></i></div>
+<div>
+<strong>Email</strong>
+<a href="mailto:info@concepthealthclinic.com">info@concepthealthclinic.com</a>
+<p class="small text-muted-soft mb-0">General inquiries only not for medical information.</p>
+</div>
+</div>
+<div class="contact-row">
+<div class="contact-row__icon"><i aria-hidden="true" class="fa-regular fa-clock"></i></div>
+<div style="width:100%">
+<strong>Clinic Hours</strong>
+<table class="hours-table" data-hours-table="">
+<caption class="visually-hidden">Concept Health Clinic opening hours in Central Time</caption>
+<tbody>
+<tr data-day="1"><td>Monday</td><td>9:00 AM – 5:00 PM</td></tr>
+<tr data-day="2"><td>Tuesday</td><td>9:00 AM – 5:00 PM</td></tr>
+<tr data-day="3"><td>Wednesday</td><td>9:00 AM – 5:00 PM</td></tr>
+<tr data-day="4"><td>Thursday</td><td>9:00 AM – 5:00 PM</td></tr>
+<tr data-day="5"><td>Friday</td><td>9:00 AM – 5:00 PM</td></tr>
+<tr data-day="6"><td>Saturday</td><td>9:00 AM – 1:00 PM</td></tr>
+<tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
+</tbody>
+</table>
+<p class="small text-muted-soft mt-2 mb-0">All times are Central Time. Holiday hours may vary.</p>
+</div>
+</div>
+<!-- Text-message contact link. -->
+<a class="contact-wa" href="sms:+19036002100">
+<span aria-hidden="true" class="contact-wa__icon"><i class="fa-solid fa-comment-sms"></i></span>
+<span class="contact-wa__text">
+<span class="contact-wa__title">Text Message</span>
+<span class="contact-wa__meta">(903) 600-2100 · general questions only</span>
+</span>
+</a><span class="clinic-fax">Fax: (903) 205-8034</span>
+</div>
+</div>
+<div class="col-lg-7" data-reveal="right">
+<div class="contact-card glass">
+<h3 class="h5 mb-1">Send Us a General Inquiry</h3>
+<p class="small text-muted-soft mb-4">
+                Fields marked * are required. We respond during clinic hours.
+              </p>
+<div class="form-notice mb-4">
+<i aria-hidden="true" class="fa-solid fa-triangle-exclamation"></i>
+<span>
+<strong>Please do not include medical histories, symptoms, diagnoses, or other
+                  sensitive health information in this general inquiry form.</strong>
+                  For medical matters, contact the clinic by phone or use an approved secure patient
+                  communication channel.
+                </span>
+</div>
+<form id="inquiryForm" novalidate="">
+<noscript><p>Please call <a href="tel:+19036002100">(903) 600-2100</a><span class="clinic-fax">Fax: (903) 205-8034</span> or email <a href="mailto:info@concepthealthclinic.com">info@concepthealthclinic.com</a> for general inquiries. This form requires JavaScript.</p></noscript>
+<fieldset data-form-fields="" disabled="" style="border:0;padding:0;margin:0;min-width:0">
+<div class="row g-3">
+<div class="col-md-6">
+<label class="form-label" for="fullName">Full Name *</label>
+<input autocomplete="name" class="form-control" id="fullName" minlength="2" name="fullName" placeholder="e.g., John Doe" required="" type="text"/>
+<div class="invalid-feedback">Please enter your name.</div>
+</div>
+<div class="col-md-6">
+<label class="form-label" for="email">Email Address *</label>
+<input autocomplete="email" class="form-control" id="email" name="email" placeholder="you@example.com" required="" type="email"/>
+<div class="invalid-feedback">Please enter a valid email address.</div>
+</div>
+<div class="col-md-6">
+<label class="form-label" for="phone">Phone Number *</label>
+<input autocomplete="tel" class="form-control" id="phone" name="phone" pattern="[0-9+\(\)\-.\s]{7,20}" placeholder="(903) 000-0000" required="" type="tel"/>
+<div class="invalid-feedback">Please enter a phone number we can reach you on.</div>
+</div>
+<div class="col-md-6">
+<label class="form-label" for="inquiryType">Inquiry Type *</label>
+<select class="form-select" id="inquiryType" name="inquiryType" required="">
+<option disabled="" selected="" value="">Choose one…</option>
+<option>New patient appointment</option>
+<option>Internal Medicine</option>
+<option>Geriatric Medicine</option>
+<option>Insurance &amp; billing</option>
+<option>Patient portal access</option>
+<option>Records request</option>
+<option>Other general question</option>
+</select>
+<div class="invalid-feedback">Please choose an inquiry type.</div>
+</div>
+<div class="col-12">
+<label class="form-label" for="message">Message *</label>
+<textarea class="form-control" id="message" minlength="10" name="message" placeholder="Tell us how we can help without personal health details." required="" rows="4"></textarea>
+<div class="invalid-feedback">Please add a short message (10 characters or more).</div>
+</div>
+<!-- Honeypot: invisible to humans, irresistible to bots -->
+<div aria-hidden="true" class="col-12" style="position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden">
+<label for="company_website">Company website</label>
+<input autocomplete="off" id="company_website" name="company_website" tabindex="-1" type="text"/>
+</div>
+<div class="col-12">
+<div class="form-check">
+<input class="form-check-input" id="consent" name="consent" required="" type="checkbox"/>
+<label class="form-check-label small" for="consent">
+                        I understand this form is for general inquiries only, and that it is not a
+                        secure channel for medical information. *
+                      </label>
+<div class="invalid-feedback">Please confirm before submitting.</div>
+</div>
+</div>
+<div class="col-12 d-flex flex-wrap gap-2 align-items-center">
+<button class="btn btn-glass-primary" type="submit">
+<i aria-hidden="true" class="fa-solid fa-paper-plane"></i> Send Inquiry
+                    </button>
+</div>
+<div class="col-12">
+<div aria-live="polite" class="form-status" id="formStatus" role="status"></div>
+</div>
+</div>
+</fieldset>
+</form>
+</div>
+</div>
+</div>
+<div aria-labelledby="contact-map-title" class="contact-directions glass">
+<div class="contact-directions__head">
+<div><h3 id="contact-map-title">Find us &amp; get directions</h3><p>Gateway Central · 4616 US Highway 75, Suite 203 'A', Denison, Texas 75020</p></div>
+<a class="btn btn-glass-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=4616+US+Highway+75+Suite+203+Denison+TX+75020" rel="noopener noreferrer" target="_blank">Get directions</a>
+</div>
+<iframe allowfullscreen="" height="360" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=4616+US+Highway+75+Suite+203+Denison+TX+75020&amp;z=16&amp;output=embed" title="Google Maps Concept Health Clinic, Denison" width="100%"></iframe>
+</div>
+</div>
+</section>
+</div><!-- .home-scroll-panels -->
+</main>
+<!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+<footer aria-labelledby="footer-title" class="site-footer surface-navy">
+<div class="container">
+<h2 class="visually-hidden" id="footer-title">Concept Health Clinic site information</h2>
+<div class="site-footer__grid">
+<div class="footer-brand">
+<a aria-label="Concept Health Clinic back to top" class="brand mb-3" href="#home">
+<span aria-hidden="true" class="brand__mark brand__mark--footer">
+<img alt="" decoding="async" height="30" src="assets/logo-mark.webp" width="30"/>
+</span>
+<span class="brand__text">
+<span class="brand__name">Concept Health Clinic</span>
+<span class="brand__tag">Comprehensive Adult Care</span>
+</span>
+</a>
+<p class="footer-about">
+<strong style="color:#fff">Concept Health Clinic Denison</strong> provides
+            patient-centered <strong style="color:#fff">Internal Medicine</strong> and specialized
+            <strong style="color:#fff">Geriatric Medicine</strong> in Denison, Texas. Led by
+            Rafay Latif, MD, MHA.
+          </p>
+<!-- Real destinations only. Generic facebook.com / instagram.com /
+               linkedin.com links were removed they led to empty homepages and
+               would read as broken to a visitor. Add the clinic's real profile
+               URLs here once they exist, and mirror them in the sameAs schema. -->
+<div class="social-row">
+<a aria-label="Find Concept Health Clinic on Google Maps" href="https://www.google.com/maps/search/?api=1&amp;query=4616+US+Highway+75+Suite+203+Denison+TX+75020" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-google"></i></a>
+<a aria-label="Email Concept Health Clinic" href="mailto:info@concepthealthclinic.com"><i aria-hidden="true" class="fa-regular fa-envelope"></i></a>
+<a aria-label="Access the Concept Health Clinic patient portal" href="https://mycw263.ecwcloud.com/portal32043/jsp/100mp/login_otp.jsp" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-solid fa-lock"></i></a>
+</div>
+</div>
+<div>
+<h3 class="footer-title">Quick Links</h3>
+<ul class="footer-links">
+<li><a href="#home"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Home</a></li>
+<li><a href="about.html" target="_self"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> About the Clinic</a></li>
+<li><a href="#mission"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Mission &amp; Values</a></li>
+<li><a href="rafay-latif.html"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Rafay Latif, MD, MHA</a></li>
+<li><a href="internal-medicine-denison-tx.html"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Internal Medicine</a></li>
+<li><a href="geriatric-medicine-denison-tx.html"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Geriatric Medicine</a></li>
+<li><a href="patient-resources.html"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Patient Resources</a></li><li><a href="common-geriatric-syndrome.html">Common Geriatric Syndrome</a></li>
+</ul>
+</div>
+<div>
+<h3 class="footer-title">Patients</h3>
+<ul class="footer-links">
+<li><a href="contact.html"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Contact</a></li>
+<li><a href="https://mycw263.ecwcloud.com/portal32043/jsp/100mp/login_otp.jsp" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Patient Portal</a></li>
+<li><a href="#faq"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> FAQs</a></li>
+<li><a href="privacy-policy.html"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Privacy Policy</a></li>
+<li><a href="accessibility.html"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i> Accessibility Statement</a></li>
+</ul>
+</div>
+<div>
+<h3 class="footer-title">Contact</h3>
+<ul class="footer-contact">
+<li>
+<i aria-hidden="true" class="fa-solid fa-phone"></i>
+<a class="fw-bold" href="tel:+19036002100">(903) 600-2100</a><span class="clinic-fax">Fax: (903) 205-8034</span>
+</li>
+<li>
+<i aria-hidden="true" class="fa-regular fa-envelope"></i>
+<a href="mailto:info@concepthealthclinic.com">info@concepthealthclinic.com</a>
+</li>
+<li>
+<i aria-hidden="true" class="fa-solid fa-location-dot"></i>
+<span>Gateway Central<br/>4616 US Highway 75, Suite 203 'A'<br/>Denison, TX 75020</span>
+</li>
+<li>
+<i aria-hidden="true" class="fa-regular fa-clock"></i>
+<span>Mon–Fri 9:00 AM–5:00 PM<br/>Sat 9:00 AM–1:00 PM · Sun Closed<br/><span style="opacity:.7">Central Time</span></span>
+</li>
+</ul>
+</div>
+</div>
+<div class="emergency-bar">
+<i aria-hidden="true" class="fa-solid fa-truck-medical"></i>
+<span>
+<strong>Medical emergency?</strong> Call 911 or go to the nearest emergency department.
+          This website, its forms, and ordinary email are never appropriate for urgent medical
+          concerns.
+        </span>
+</div>
+<p class="disclaimer">
+<strong style="color:rgba(255,255,255,.72)">Medical disclaimer:</strong>
+        Information on this website is for general educational purposes and does not replace
+        individualized medical advice, diagnosis, or treatment. If you are experiencing a medical
+        emergency, call 911.
+      </p>
+<div class="footer-bottom">
+<p class="footer-credit">Design and Develop by: <a href="https://ahmedranks.com/">Ahmedranks</a></p>
+<span>© <span data-current-year="">2026</span> Concept Health Clinic. All rights reserved.</span>
+<span class="footer-stats">
+<a href="#home" style="color:rgba(255,255,255,.7)">Back to top ↑</a>
+</span>
+</div>
+</div>
+</footer>
+<!-- ====================================================================
+       FLOATING ACTIONS
+       Book an appointment the single floating action
+       ==================================================================== -->
+<!-- Left stack -->
+<div class="fab-stack fab-stack--left">
+<!-- Primary booking action opens the eClinicalWorks patient portal in a
+         new tab. Shares the booking event label with the in-page portal links. -->
+<a aria-label="Book an appointment online through the Concept Health Clinic patient portal" class="fab fab--booking" href="https://mycw263.ecwcloud.com/portal32043/jsp/100mp/login_otp.jsp" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fa-regular fa-calendar-check"></i>
+<span class="fab__label">Book an appointment</span>
+</a>
+</div>
+<!-- Back to top -->
+<button aria-label="Back to top" class="back-to-top" id="backToTop" type="button">
+<i aria-hidden="true" class="fa-solid fa-arrow-up"></i>
+</button>
+<!-- ====================================================================
+       CHATBOT PANEL
+       ==================================================================== -->
+<section aria-hidden="true" aria-label="Clara Concept Health Clinic patient assistant" class="chatbot glass" id="chatbot">
+<header class="chatbot__head">
+<div aria-hidden="true" class="chatbot__avatar"><i class="fa-solid fa-user-nurse"></i></div>
+<div class="chatbot__head-text">
+<strong>Clara · Patient Assistant</strong>
+<span><i aria-hidden="true" class="fa-solid fa-circle"></i> Online · answers instantly</span>
+</div>
+<button aria-label="Close chat" class="chatbot__close" id="chatClose" type="button">
+<i aria-hidden="true" class="fa-solid fa-xmark"></i>
+</button>
+</header>
+<div aria-label="Conversation" aria-live="polite" class="chatbot__body" id="chatBody" role="log">
+<!-- The opening message is rendered by js/chatbot.js from js/config.js -->
+</div>
+<div aria-label="Suggested replies" class="chatbot__chips" id="chatChips"></div>
+<form autocomplete="off" class="chatbot__foot" id="chatForm">
+<label class="visually-hidden" for="chatInput">Type your question</label>
+<input class="chatbot__input" id="chatInput" maxlength="240" placeholder="Ask about appointments, geriatric care…" type="text"/>
+<button aria-label="Send message" class="chatbot__send" id="chatSend" type="submit">
+<i aria-hidden="true" class="fa-solid fa-paper-plane"></i>
+</button>
+</form>
+</section>
+<!-- ====================================================================
+       JAVASCRIPT
+       Order matters: config → vendor → feature modules.
+       All vendors are deferred; feature scripts run after them.
+       ==================================================================== -->
+<!--
+    FORM ENDPOINT
+    -------------
+    Set a secure, HIPAA-appropriate intake endpoint before launch. Until it is
+    set, the form deliberately refuses to claim success and hands the visitor
+    a phone number and a pre-filled email instead.
+
+      <script>window.CHC.forms = { endpoint: "https://forms.example.com/intake" };</script>
+
+    Place that snippet AFTER js/config.js loads.
+  -->
+<script defer="" src="js/config.js?v=1c586e1b2e"></script>
+<script defer="" src="js/main.js?v=30b44dc46e"></script>
+<script defer="" src="js/engagement.js?v=136798176c"></script>
+<script defer="" src="js/analytics.js?v=572980095b"></script>
+<script defer="" src="js/chatbot.js?v=d48c40145a"></script>
+<p aria-live="polite" class="visually-hidden" id="prefAnnounce" role="status"></p>
+<script defer="" src="js/accessibility.js?v=e8681c3def"></script>
+<script defer="" src="js/home-reveal.js?v=c9d38b59eb"></script>
+</body>
+</html>
